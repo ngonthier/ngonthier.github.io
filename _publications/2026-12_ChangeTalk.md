@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/2026-12_ChangeTalk
 excerpt: 'LOSCAR is a multi-task vision-language model that unifies natural-language description and spatial localization of changes between two Earth observation images under a single prompt-driven, open-vocabulary paradigm.'
 date: 2026-12-01
-venue: preprint'
+venue: preprint
 github: 
 paperurl: https://arxiv.org/pdf/2612.03848.pdf
 citation: 'Benidir Y. (2026). &quot; The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture&quot; <i>preprint</i>.'
@@ -13,7 +13,7 @@ teaser: OverviewLOSCAR.png
 
 [Yanis Benidir](https://yb23.github.io/), [Elliot Vincent](https://elliotvincent.github.io/), [Clément Mallet](https://www.umr-lastig.fr/clement-mallet/) and  **Nicolas Gonthier**
 
-[PDF](https://arxiv.org/abs/2612.03848) - [HF Dataset Page - Coming soon]() - [Project Page](https://yb23.github.io/projects/cywta/) - [Code - Coming soon]()
+[PDF](https://arxiv.org/abs/2612.03848) - [HF Dataset Page - Coming soon]() - [Project Page - Coming Soon](https://yb23.github.io/projects/cywta/) - [Code - Coming soon]()
 
 Abstract
 ======
