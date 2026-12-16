@@ -2,7 +2,7 @@
 title: "The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture"
 collection: publications
 permalink: /publication/2026-12_ChangeTalk
-excerpt: 'This paper is about a new pipeline to create a hybrid semantic change detection dataset for pretraining models. We provide a comprehensive evaluation of transfer learning on 5 different datasets and 4 scenarios.'
+excerpt: 'LOSCAR is a multi-task vision-language model that unifies natural-language description and spatial localization of changes between two Earth observation images under a single prompt-driven, open-vocabulary paradigm.'
 date: 2026-12-01
 venue: preprint'
 github: 
@@ -14,6 +14,7 @@ teaser: OverviewLOSCAR.png
 [Yanis Benidir](https://yb23.github.io/), [Elliot Vincent](https://elliotvincent.github.io/), [Clément Mallet](https://www.umr-lastig.fr/clement-mallet/) and  **Nicolas Gonthier**
 
 [PDF](https://arxiv.org/abs/2612.03848) - [HF Dataset Page - Coming soon]() - [Project Page](https://yb23.github.io/projects/cywta/) - [Code - Coming soon]()
+
 Abstract
 ======
 
@@ -30,6 +31,5 @@ Keywords
 LOSCAR Overview.
 # ![The Change You Want To Talk Overview.](https://ngonthier.github.io/images/OverviewLOSCAR.png)
 
-LOSCAR jointly provides spatial and narrative information for the visual-questionanswering task (FSC-180k dataset). The answer comes with pre- and post- dense semantic masks,
-using the open vocabulary labels discovered from the labels available in the initial dataset.
-# ![LOSCAR output.](https://ngonthier.github.io/images/OverviewLOSCAR.png)
+LOSCAR jointly provides spatial and narrative information for the visual-questionanswering task (FSC-180k dataset). The answer comes with pre- and post- dense semantic masks, using the open vocabulary labels discovered from the labels available in the initial dataset.
+# ![LOSCAR output.](https://ngonthier.github.io/images/LOSCAR_output.png)
